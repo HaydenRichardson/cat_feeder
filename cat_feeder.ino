@@ -38,7 +38,7 @@ void loop() {
   if((now.hour() == 12 || now.hour() == 18) && !triggered){
     //check for filled
     if(reading < maxWeight){
-        servo.attach(serv);
+      servo.attach(serv);
       servo.write(0);
       delay(5000);
       servo.write(70);
